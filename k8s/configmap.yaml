@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: express-app-config
+  namespace: express-lab
+data:
+  APP_NAME: "School Management Demo"
+  APP_ENV: "production"
+  APP_PORT: "3000"
+  LOG_LEVEL: "info"
+  DB_HOST: "demo-database"
+  DB_PORT: "5432"
